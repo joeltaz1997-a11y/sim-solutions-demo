@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frasca RTD — a reconfigurable, FAA-approved AATD flight simulator with real Garmin G1000 NXi avionics, leased by Sim Solutions to flight schools and aviation universities.">
+    <title>Frasca RTD Flight Simulator — Sim Solutions</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/favicon.png" type="image/png">
+
+    <!-- Google Fonts: Space Grotesk (titulares) + Inter (cuerpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Skip to content</a>
+
+    <header>
+        <nav class="navbar" aria-label="Principal">
+            <div class="container navbar__inner">
+                <a class="navbar__logo" href="index.html" aria-label="Sim Solutions — Inicio">
+                    <img src="img/logo.png" alt="Sim Solutions">
+                </a>
+
+                <div class="navbar__menu-wrap">
+                    <ul class="navbar__menu">
+                        <li class="navbar__item">
+                            <a class="navbar__link" href="index.html">Home</a>
+                        </li>
+                        <li class="navbar__item navbar__item--dropdown">
+                            <a class="navbar__link" href="airplanes.html" aria-haspopup="true" aria-expanded="false">
+                                Airplanes <span class="navbar__caret" aria-hidden="true"></span>
+                            </a>
+                            <ul class="navbar__dropdown">
+                                <li><a href="airplanes.html">All Airplanes</a></li>
+                                <li><a href="airplane-cessna-172.html">Cessna 172 Skyhawk</a></li>
+                                <li><a href="airplane-cessna-182rg.html">Cessna 182 RG</a></li>
+                                <li><a href="airplane-diamond-da40.html">Diamond DA40</a></li>
+                                <li><a href="airplane-piper-seminole.html">Piper Seminole</a></li>
+                                <li><a href="airplane-piper-archer.html">Piper Archer</a></li>
+                            </ul>
+                        </li>
+                        <li class="navbar__item navbar__item--dropdown">
+                            <a class="navbar__link is-active" href="#0" aria-haspopup="true" aria-expanded="false">
+                                Simulators <span class="navbar__caret" aria-hidden="true"></span>
+                            </a>
+                            <ul class="navbar__dropdown">
+                                <li><a href="virtual-fly.html">VirtualFly Simulators</a></li>
+                                <li><a href="redbird.html">Redbird Simulators</a></li>
+                                <li><a href="frasca.html">Frasca Simulators</a></li>
+                            </ul>
+                        </li>
+                        <li class="navbar__item">
+                            <a class="navbar__link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="navbar__actions">
+                        <a href="apply.html" class="btn btn-primary btn--sm">Apply</a>
+                    </div>
+                </div>
+
+                <button class="navbar__toggle" type="button"
+                        data-toggle-menu
+                        aria-label="Abrir menú"
+                        aria-expanded="false">
+                    <span class="barras" aria-hidden="true"></span>
+                </button>
+            </div>
+        </nav>
+        <div class="menu-overlay" aria-hidden="true"></div>
+    </header>
+
+    <main id="contenido">
+
+        <!-- ===================== CABECERA DE PÁGINA ===================== -->
+        <section class="page-hero">
+            <div class="container page-hero__inner" data-animar>
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a> <span class="sep">/</span>
+                    <a href="#0">Simulators</a> <span class="sep">/</span>
+                    <span>Frasca RTD</span>
+                </nav>
+                <h1 class="page-hero__title display display--md">Frasca RTD</h1>
+                <p class="page-hero__text">
+                    A reconfigurable, FAA-approved AATD built around real Garmin G1000 NXi avionics —
+                    switch between the Cessna 172, Piper Seminole and Piper Archer from a single device.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===================== WHAT IS THE FRASCA RTD? + BENEFITS (bento) ===================== -->
+        <section class="section">
+            <div class="container">
+                <div class="bento">
+
+                    <!-- Imagen destacada + descripción -->
+                    <article class="bento__cell bento__cell--big" data-animar data-tilt>
+                        <span class="badge cell__badge">FAA AATD</span>
+                        <div class="cell__media" style="aspect-ratio:16/11">
+                            <img src="img/products/frasca/frasca1.png" alt="Frasca RTD reconfigurable flight training device">
+                        </div>
+                        <span class="cell__eyebrow">Frasca RTD</span>
+                        <h2 class="cell__title">What is the Frasca RTD?</h2>
+                        <p class="cell__text">
+                            The Frasca RTD is an Advanced Aviation Training Device (AATD) designed to deliver
+                            an immersive training experience. Engineered to be reconfigurable, it lets flight
+                            schools switch between aircraft models like the Cessna 172, Piper Seminole and Piper
+                            Archer — adapting training programs to diverse student needs without the investment
+                            of purchasing multiple simulators.
+                        </p>
+                        <div class="cell__foot">
+                            <a href="contact.html" class="btn btn-primary btn--sm">Contact</a>
+                        </div>
+                    </article>
+
+                    <!-- Beneficios de arrendar con Sim Solutions -->
+                    <div class="bento__cell" data-animar data-delay="80">
+                        <span class="cell__icon"><span class="icon" data-icon="attach_money" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Cost-Effectiveness</h3>
+                        <p class="cell__text">Leasing simulators minimizes upfront capital expenditures, making advanced flight training accessible to more schools.</p>
+                    </div>
+                    <div class="bento__cell bento__cell--cian" data-animar data-delay="140">
+                        <span class="cell__icon"><span class="icon" data-icon="support_agent" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Comprehensive Support</h3>
+                        <p class="cell__text">Full installation and ongoing support, so flight schools can focus on quality training without technical interruptions.</p>
+                    </div>
+                    <div class="bento__cell" data-animar data-delay="200">
+                        <span class="cell__icon"><span class="icon" data-icon="calendar_month" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Flexible Lease Terms</h3>
+                        <p class="cell__text">With lease durations ranging from 12 to 72 months, schools can select a plan that fits their financial strategy.</p>
+                    </div>
+
+                    <!-- Por qué elegir Sim Solutions (panel ancho) -->
+                    <div class="bento__cell bento__cell--wide bento__cell--solido" data-animar>
+                        <span class="cell__eyebrow">Why Frasca</span>
+                        <h3 class="cell__title">Why Choose Sim Solutions?</h3>
+                        <p class="cell__text">
+                            By partnering with Sim Solutions, flight schools gain access to cutting-edge
+                            training devices that enhance their educational offerings and prepare students
+                            for successful careers in aviation. Our commitment to quality and customer service
+                            ensures that your training programs are both effective and efficient.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== TECHNICAL SPECIFICATIONS (9 ítems) ===================== -->
+        <section class="section section--tope">
+            <div class="container">
+                <div class="section-header" data-animar>
+                    <span class="eyebrow">Frasca RTD</span>
+                    <h2 class="section-title">Technical Specifications</h2>
+                    <p class="section-subtitle">A reconfigurable, all-metal AATD built around real Garmin G1000 NXi avionics.</p>
+                </div>
+
+                <div class="bento">
+                    <!-- 1 -->
+                    <div class="bento__cell" data-animar data-delay="0">
+                        <span class="cell__icon"><span class="icon" data-icon="straighten" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Dimensions</h3>
+                        <p class="cell__text">Single Channel: Width 39.9", Length 64.6", Height 61.6".<br>Three Channel: Width 79.9", Length 74.5", Height 60.6".</p>
+                    </div>
+                    <!-- 2 -->
+                    <div class="bento__cell" data-animar data-delay="60">
+                        <span class="cell__icon"><span class="icon" data-icon="monitor" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Visual Display Options</h3>
+                        <p class="cell__text">Single or three-channel setups offer versatility in training environments.</p>
+                    </div>
+                    <!-- 3 -->
+                    <div class="bento__cell" data-animar data-delay="120">
+                        <span class="cell__icon"><span class="icon" data-icon="touch_app" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">User-Friendly Interface</h3>
+                        <p class="cell__text">The browser-based interface simplifies instructor operations, allowing easy access to all controls.</p>
+                    </div>
+                    <!-- 4 -->
+                    <div class="bento__cell" data-animar data-delay="0">
+                        <span class="cell__icon"><span class="icon" data-icon="flight" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Models</h3>
+                        <p class="cell__text">Cessna 172 · Piper Seminole · Piper Archer.</p>
+                    </div>
+                    <!-- 5 -->
+                    <div class="bento__cell" data-animar data-delay="60">
+                        <span class="cell__icon"><span class="icon" data-icon="cached" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Reconfigurability</h3>
+                        <p class="cell__text">Easily convert between aircraft models, accommodating varying training requirements.</p>
+                    </div>
+                    <!-- 6 -->
+                    <div class="bento__cell bento__cell--cian" data-animar data-delay="120">
+                        <span class="cell__icon"><span class="icon" data-icon="dashboard" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Real Garmin G1000 NXi Software</h3>
+                        <p class="cell__text">Students can practice with real-world avionics, ensuring they are familiar with the controls.</p>
+                    </div>
+                    <!-- 7 -->
+                    <div class="bento__cell" data-animar data-delay="0">
+                        <span class="cell__icon"><span class="icon" data-icon="verified" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Durable Construction</h3>
+                        <p class="cell__text">Built with all-metal materials, the RTD withstands the rigors of frequent use.</p>
+                    </div>
+                    <!-- 8 -->
+                    <div class="bento__cell" data-animar data-delay="60">
+                        <span class="cell__icon"><span class="icon" data-icon="tablet_android" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">App-Based Instructor/Operator Station (IOS)</h3>
+                        <p class="cell__text">Instructors can manage flight scenarios conveniently via a tablet or smartphone.</p>
+                    </div>
+                    <!-- 9 -->
+                    <div class="bento__cell" data-animar data-delay="120">
+                        <span class="cell__icon"><span class="icon" data-icon="home_repair_service" aria-hidden="true"></span></span>
+                        <h3 class="cell__title" style="font-size:1.2rem">Modular Design</h3>
+                        <p class="cell__text">Features standardized Line Replaceable Units (LRUs), which facilitate easy maintenance and diagnostics.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== GALERÍA DEL PRODUCTO (bento de imágenes) ===================== -->
+        <section class="section section--tope">
+            <div class="container">
+                <div class="bento">
+                    <div class="bento__cell bento__cell--half" data-animar data-delay="0" data-tilt>
+                        <div class="cell__media" style="aspect-ratio:16/11">
+                            <img src="img/products/frasca/frasca2.png" alt="Frasca RTD cockpit with Garmin G1000 NXi avionics">
+                        </div>
+                    </div>
+                    <div class="bento__cell bento__cell--half" data-animar data-delay="100" data-tilt>
+                        <div class="cell__media" style="aspect-ratio:16/11">
+                            <img src="img/products/frasca/frasca3.png" alt="Frasca RTD three-channel visual display configuration">
+                        </div>
+                    </div>
+                    <div class="bento__cell bento__cell--full" data-animar data-delay="160" data-tilt>
+                        <div class="cell__media" style="aspect-ratio:21/9">
+                            <img src="img/products/frasca/frasca4.png" alt="Frasca RTD reconfigurable AATD setup">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT (CTA final) ===================== -->
+        <section class="section section--tope">
+            <div class="container">
+                <div class="cta-band" data-animar>
+                    <div>
+                        <span class="eyebrow">Sim Solutions</span>
+                        <h2 class="cta-band__title">Contact Us</h2>
+                        <p class="cta-band__text">
+                            Ready to enhance your flight training program with the Frasca RTD? Contact Sim
+                            Solutions today to learn more about our leasing options and how we can help you
+                            provide the best training for your students.
+                        </p>
+                    </div>
+                    <div class="cta-band__actions">
+                        <a href="contact.html" class="btn btn-primary btn--lg">Contact Us</a>
+                        <a href="apply.html" class="btn btn-outline btn--lg">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Marca + descripción -->
+                <div class="footer__col">
+                    <div class="footer__logo">
+                        <a href="index.html" aria-label="Sim Solutions — Inicio">
+                            <img src="img/logo.png" alt="Sim Solutions">
+                        </a>
+                    </div>
+                    <p class="footer__about">
+                        Sim Solutions leases training airplanes and FAA-approved AATD flight simulators
+                        to flight schools and aviation universities across the United States.
+                    </p>
+                    <div class="social">
+                        <a href="#0" aria-label="Facebook"><span class="icon" data-icon="facebook" aria-hidden="true"></span></a>
+                        <a href="#0" aria-label="Twitter / X"><span class="icon" data-icon="alternate_email" aria-hidden="true"></span></a>
+                        <a href="#0" aria-label="YouTube"><span class="icon" data-icon="smart_display" aria-hidden="true"></span></a>
+                        <a href="#0" aria-label="Instagram"><span class="icon" data-icon="photo_camera" aria-hidden="true"></span></a>
+                    </div>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="footer__col">
+                    <h4 class="footer__title">Newsletter</h4>
+                    <p class="footer__about">Subscribe to get the latest content and updates.</p>
+                    <form class="newsletter" data-newsletter aria-label="Suscripción al boletín">
+                        <input type="email" name="email" placeholder="Enter your email" aria-label="Email" required>
+                        <button type="submit" class="btn btn-primary btn--sm">Subscribe</button>
+                    </form>
+                </div>
+
+                <!-- Contacto -->
+                <div class="footer__col footer__contact">
+                    <h4 class="footer__title">Contact Us</h4>
+                    <a href="mailto:sales@airplanesims.com">
+                        <span class="icon" data-icon="mail" aria-hidden="true"></span> sales@airplanesims.com
+                    </a>
+                    <a href="tel:+14079251337">
+                        <span class="icon" data-icon="call" aria-hidden="true"></span> +1 (407) 925-1337
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; <span data-anio>2026</span> Sim Solutions. All rights reserved.</p>
+                <nav class="footer__legal" aria-label="Legal">
+                    <a href="apply.html">Apply</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón volver arriba -->
+    <a href="#" class="scroll-top" aria-label="Volver arriba">
+        <span class="icon" data-icon="arrow_upward" aria-hidden="true"></span>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
